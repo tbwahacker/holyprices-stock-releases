@@ -28,10 +28,21 @@ Holyprices Stock keeps track of how much of each product is in each of your stor
 
 ## 1. Getting started
 
-1. Install **HolypricesStock-Setup.exe** on the office PC.
+### Downloads (always the newest version)
+
+| For | Download |
+|---|---|
+| 💻 Office PC (Windows) | [**HolypricesStock-Setup.exe**](https://github.com/tbwahacker/holyprices-stock-releases/releases/latest/download/HolypricesStock-Setup.exe) |
+| 📱 Android phones | [**HolypricesStock.apk**](https://github.com/tbwahacker/holyprices-stock-releases/releases/latest/download/HolypricesStock.apk) |
+
+All versions and their release notes: https://github.com/tbwahacker/holyprices-stock-releases/releases
+
+### Install on the office PC
+
+1. Click **HolypricesStock-Setup.exe** above to download it, then open it. If Windows shows "Windows protected your PC", click **More info → Run anyway**.
 2. When Windows asks about the firewall, click **Allow**. This lets phones connect.
 3. The app opens in the browser. Keep the PC on while people are working; everyone connects to it.
-4. Do the first setup in this order:
+4. Do the first setup in this order (screenshots below):
    1. **Settings**: company name and logo.
    2. **Stores**: create your stores.
    3. **Products**: create products, or import them (section 9).
@@ -39,6 +50,9 @@ Holyprices Stock keeps track of how much of each product is in each of your stor
    5. **Users**: create staff accounts, give them roles, and assign store keepers to their stores.
 
 ## 2. Logging in
+
+![Login page](images/login.png)
+*The login page. ① **Forgot password?** ② **User Manual** (this guide).*
 
 - **First time:** log in as `admin` with password `admin123`.
   1. A 6-digit code is emailed to the owner's email (twaloadam@gmail.com). Type it in.
@@ -51,7 +65,12 @@ Holyprices Stock keeps track of how much of each product is in each of your stor
   This only works if your profile has an email address; otherwise ask the admin to reset your password.
 - **Show/hide password:** tap the eye icon (mobile).
 
+![Forgot password](images/forgot.png)
+
 ## 3. Screens at a glance
+
+![Home page](images/home.png)
+*Home: the menu on the left; refresh, dark mode and your name at the top.*
 
 | Menu | Who sees it | What it's for |
 |---|---|---|
@@ -77,9 +96,13 @@ At the top of every page:
 - Click **Edit** to change a store. Untick **Active** to hide a store without deleting it.
 - The list shows how many products each store has, the total quantity, and its store keepers.
 
+![Stores](images/stores.png)
+
 **Products** (menu → Products)
 - **Name** is required. **Code** is optional; if left empty, the system creates one, such as `P00001`.
 - The **Stock per store** column shows where each product is, for example `Main: 50 · Branch: 5`. Click it to open that store's stock.
+
+![Products](images/products.png)
 
 ## 5. Users, roles and store keepers
 
@@ -107,11 +130,17 @@ Example roles:
 - **Manager:** add approve orders, see orders from any day, and view history.
 - **Admin:** everything. The `admin` user always has everything.
 
+![Roles](images/roles.png)
+*Editing the "Manager" role: tick the permissions on the left and click Save.*
+
 **Users** (menu → Users)
 - Fill in the username, name, email, password and roles.
 - **Assigned stores:** tick the stores this person works in. They will **only** see and work on those stores, on both the PC and the phone.
 - Leave all stores unticked to give access to **all** stores.
 - When editing, leave the password empty to keep the current one.
+
+![Users](images/users.png)
+*Editing store keeper "juma": the highlighted **Assigned stores** boxes limit him to Branch A.*
 
 ## 6. Viewing stock
 
@@ -119,6 +148,9 @@ Menu → **Stock**.
 - Pick a store, or type in **Search**, then click **Filter**.
 - **Export Excel** downloads the current stock.
 - **Import CSV/Excel**: see section 9.
+
+![Stock](images/stock.png)
+*① Export Excel ② Import CSV/Excel ③ Edit quantity (🗑 next to it deletes).*
 
 ## 7. Stock orders: add, remove, move
 
@@ -131,6 +163,9 @@ Menu → **New Order**:
 3. Add the products and quantities. Use **Add item** for more lines.
 4. Click **Save Order**.
 
+![New order](images/order_new.png)
+*A Move order from Warehouse to Main Store.*
+
 The order is now **Pending**. Stock does **not** change until it is approved.
 
 ## 8. Approving orders
@@ -139,6 +174,12 @@ Menu → **Stock Orders** → **Pending** → **Approve** on an order:
 1. Each item shows the requested quantity in a box. **Change it** if the real amount is different.
 2. Click **Approve**. The stock changes immediately.
 3. Or click **Reject**. Nothing changes, and the rejection is recorded.
+
+![Approve an order](images/order_approve.png)
+*① Change the quantity if needed ② Approve ③ Reject.*
+
+![Orders list](images/orders.png)
+*The orders list: Pending (yellow), Approved (green), Rejected (red).*
 
 Remove and Move are refused if the store doesn't have enough stock.
 
@@ -167,6 +208,9 @@ Stock → **Import CSV/Excel** → choose the file. A **preview** opens, and **n
   Tick **Accept** per row, or **Accept all**. Rows you don't tick are skipped.
 - ✅ **Ready (green):** these rows are imported.
 
+![Import preview](images/import_preview.png)
+*Preview of a file: 2 errors are skipped, 2 rows need approval (Rice is accepted here), and 2 rows are ready.*
+
 Click **Confirm Import**.
 
 ## 10. Editing and deleting
@@ -174,6 +218,8 @@ Click **Confirm Import**.
 These are for users with the edit/delete permissions. **Everything is recorded** in Movement History.
 
 - **Stock:** ✏ changes the quantity (a **reason** is required). 🗑 removes that product from that store.
+
+  ![Edit stock](images/stock_edit.png)
 - **Orders:** 🗑 deletes Pending or Rejected orders. Approved orders can't be deleted, because the stock already changed; create an opposite order instead.
 - **Products / Stores:** 🗑 deletes them. If they were used in orders, untick **Active** instead.
 - **Users / Roles:** 🗑 deletes them. You can't delete yourself.
@@ -195,17 +241,29 @@ Menu → **Movement History**. Every change appears here:
 - **Before / Change / After** show the stock just before and just after each change.
 - Filter by store, product, type and dates.
 
+![Movement history](images/movements.png)
+
 ## 12. Settings
 
 - **App Update:** shows the installed version. **Check for update** looks for a new version (section 14).
 - **User Manual:** opens this manual.
 - **Mobile App Connection:** the address to type into the phone app, if it doesn't find the PC by itself.
 - **Company Profile:** name (also shown as the app name), address, phone, email and **logo** (an image under 2 MB).
+![Settings](images/settings.png)
+
 - **Test Mode:** for practice only. When it's ON, the red **Clear All Stock Data** button appears. It deletes all stock, orders and history (products, stores and users are kept) after you confirm. **Turn Test Mode OFF for real work.**
+
+**My Profile** (click your name at the top): change your name, email and password.
+
+![My profile](images/profile.png)
+
+**Dark mode:** click 🌙 at the top.
+
+![Dark mode](images/dark.png)
 
 ## 13. Mobile app
 
-1. Install **HolypricesStock.apk**. Android may ask to allow "Install unknown apps".
+1. On the phone, download [**HolypricesStock.apk**](https://github.com/tbwahacker/holyprices-stock-releases/releases/latest/download/HolypricesStock.apk) and open it to install. Android may ask to allow "Install unknown apps".
 2. The phone must be on the **same Wi-Fi** as the office PC, and the PC app must be running.
 3. Open the app. It finds the PC automatically. If it doesn't:
    1. Tap ⚙.
